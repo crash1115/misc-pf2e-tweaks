@@ -38,7 +38,7 @@ When enabled, adds a button to expand/collapse spell entries on PC sheets. Colla
  
 When enabled, adds a button to expand/collapse inventory sections on PC and Party sheets. Collapsed sections persist between sessions/browsers, on a per-user-per-actor basis.
 
-<img width="774" height="800" alt="image" src="https://github.com/user-attachments/assets/1a7dcc11-ce84-4949-b7f4-310ad21d5000" />
+<img height="600" alt="image" src="https://github.com/user-attachments/assets/1a7dcc11-ce84-4949-b7f4-310ad21d5000" />
 
 # Tweak Token Conditions Panel
 [User-specific setting] [ Default OFF]
