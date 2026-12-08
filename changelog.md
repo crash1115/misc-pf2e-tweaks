@@ -1,3 +1,6 @@
+### Version 0.14.7
+- Adds a setting to expand/collapse inventory sections on PC and Party sheets.
+
 ### Version 0.14.6
 - Fix error handling in post special ammo descriptions
 

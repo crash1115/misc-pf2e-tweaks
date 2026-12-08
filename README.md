@@ -33,6 +33,12 @@ When enabled, adds a button to expand/collapse spell entries on PC sheets. Colla
 
 <img height="600" alt="image" src="https://github.com/user-attachments/assets/0dcaab97-861d-4078-990e-5e87ff648105" />
 
+# Collapsible Inventory Sections
+[User-specific setting] [ Default OFF]
+ 
+When enabled, adds a button to expand/collapse inventory sections on PC and Party sheets. Collapsed sections persist between sessions/browsers, on a per-user-per-actor basis.
+
+[IMG GOES HERE]
 
 # Tweak Token Conditions Panel
 [User-specific setting] [ Default OFF]
@@ -61,14 +67,17 @@ When enabled, adds toggleable checkboxes to attack entries on NPC sheets. This c
 When enabled, ranged attacks made by Player Characters will post the ammunition's description to chat, provided the ammunition's item level is greater than 0. This setting requires the installation of libwrapper to function properly. This setting might conflict with PF2e Ranged Combat's Post Full Ammunition Description setting, so don't use both at the same time.
 
 # Automatically Open Sidebar
- [User-specific setting] [ Default OFF]
+[User-specific setting] [ Default OFF]
  
 When enabled, the sidebar on the right will automatically open when you load into Foundry. While it technically uses a different method, this might conflict with PF2e HUD's Auto Expand on Load setting, so don't use both at the same time.
 
 # Helpful Macros
-If you run into any issues with collapsible spell entries or npc attack checkboxes, you can run the following code in a script macro or the console to reset the module's saved data:
+If you run into any issues with collapsible spell entries, collapsible inventory sections, or npc attack checkboxes, you can run the following code in a script macro or the console to reset the module's saved data for the user who runs the macro:
 ```js
 game.settings.set("misc-pf2e-tweaks", "collapsedSpellEntries", {});
+```
+```js
+game.settings.set("misc-pf2e-tweaks", "collapsedInventorySections", {});
 ```
 ```js 
 game.settings.set("misc-pf2e-tweaks", "checkedNpcAttacks", {})

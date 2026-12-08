@@ -73,6 +73,30 @@
 .actor.sheet.character section.window-content form.crb-style div.spell-collections li.spellcasting-entry.misc-pf2e-tweaks-collapsed ol.spell-list {
   display: none;
 }
+.actor.sheet.character section.window-content form.crb-style section.inventory-list header h3 a.misc-pf2e-tweaks-toggle {
+  color: var(--text-light);
+}
+.actor.sheet.character section.window-content form.crb-style section.inventory-list header h3 a.misc-pf2e-tweaks-toggle i.collapse {
+  display: block;
+}
+.actor.sheet.character section.window-content form.crb-style section.inventory-list header h3 a.misc-pf2e-tweaks-toggle i.expand {
+  display: none;
+}
+.actor.sheet.character section.window-content form.crb-style section.inventory-list header h3.misc-pf2e-tweaks-collapsed a.misc-pf2e-tweaks-toggle i.collapse {
+  display: none;
+}
+.actor.sheet.character section.window-content form.crb-style section.inventory-list header h3.misc-pf2e-tweaks-collapsed a.misc-pf2e-tweaks-toggle i.expand {
+  display: block;
+}
+.actor.sheet.character section.window-content form.crb-style section.inventory-list header h3.misc-pf2e-tweaks-collapsed div.spell-ability-data {
+  display: none;
+}
+.actor.sheet.character section.window-content form.crb-style section.inventory-list header h3.misc-pf2e-tweaks-collapsed ol.spell-list {
+  display: none;
+}
+.actor.sheet.character section.window-content form.crb-style section.inventory-list ul.items.misc-pf2e-tweaks-collapsed {
+  display: none;
+}
 
 .actor.sheet.party section.window-content section.member.pf2e-misc-tweaks {
   height: unset;
@@ -121,6 +145,30 @@
 }
 .actor.sheet.party section.window-content section.member.pf2e-misc-tweaks div.misc-pf2e-tweaks-conditions-content div.conditions.high-contrast img.condition-icon:hover {
   box-shadow: 0 0 5px var(--color-shadow-primary);
+}
+.actor.sheet.party section.window-content section.inventory-list header h3 a.misc-pf2e-tweaks-toggle {
+  color: var(--text-light);
+}
+.actor.sheet.party section.window-content section.inventory-list header h3 a.misc-pf2e-tweaks-toggle i.collapse {
+  display: block;
+}
+.actor.sheet.party section.window-content section.inventory-list header h3 a.misc-pf2e-tweaks-toggle i.expand {
+  display: none;
+}
+.actor.sheet.party section.window-content section.inventory-list header h3.misc-pf2e-tweaks-collapsed a.misc-pf2e-tweaks-toggle i.collapse {
+  display: none;
+}
+.actor.sheet.party section.window-content section.inventory-list header h3.misc-pf2e-tweaks-collapsed a.misc-pf2e-tweaks-toggle i.expand {
+  display: block;
+}
+.actor.sheet.party section.window-content section.inventory-list header h3.misc-pf2e-tweaks-collapsed div.spell-ability-data {
+  display: none;
+}
+.actor.sheet.party section.window-content section.inventory-list header h3.misc-pf2e-tweaks-collapsed ol.spell-list {
+  display: none;
+}
+.actor.sheet.party section.window-content section.inventory-list ul.items.misc-pf2e-tweaks-collapsed {
+  display: none;
 }
 
 .actor.sheet.npc section.window-content div.attacks ol.strikes-list li div.controls div.misc-pf2e-tweaks-toggle {

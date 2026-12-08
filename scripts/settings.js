@@ -19,6 +19,7 @@ const DEFAULT_TAB_CONFIG = {
 }
 
 const DEFAULT_COLLAPSED_SPELL_ENTRIES = {};
+const DEFAULT_COLLAPSED_INVENTORY_SECTIONS = {};
 /* {
     "actorId": ["collapsed", "section", "ids", "go", "here"],
     "another": ["even", "more", "sections", "here"]
@@ -62,6 +63,15 @@ export function registerSettings() {
     game.settings.register(MODULE_ID, 'collapseSpellEntries', {
         name: "Collapsible Spell Entries",
         hint: "When enabled, adds a button to expand/collapse spell entries on PC sheets.",
+        scope: 'user',
+        default: false,
+        type: Boolean,
+        config: true
+    });
+
+    game.settings.register(MODULE_ID, 'collapseInventorySections', {
+        name: "Collapsible Inventory Sections",
+        hint: "When enabled, adds a button to expand/collapse inventory sections on PC and Party sheets.",
         scope: 'user',
         default: false,
         type: Boolean,
@@ -112,6 +122,13 @@ export function registerSettings() {
         config: false,
         type: Object,
         default: DEFAULT_COLLAPSED_SPELL_ENTRIES
+    });
+
+    game.settings.register(MODULE_ID, 'collapsedInventorySections', {
+        scope: 'user',
+        config: false,
+        type: Object,
+        default: DEFAULT_COLLAPSED_INVENTORY_SECTIONS
     }); 
 
     game.settings.register(MODULE_ID, 'npcAttackCheckboxes', {

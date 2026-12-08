@@ -1,6 +1,7 @@
 import { registerSettings, MODULE_ID } from "./settings.js";
 import { addSpeedsToSidebar } from "./features/sidebar-speeds.js";
 import { handleCollapsibleSpellEntries, removeCollapsibleSpellEntriesForActor } from "./features/collapsible-spell-entries.js";
+import { handleCollapsibleInventorySections, removeCollapsibleInventorySectionsForActor } from "./features/collapsible-inventory-sections.js";
 import { addConditionsToPartySheet } from "./features/party-sheet-conditions.js";
 import { handleBleedReminder } from "./features/bleed-reminder.js";
 import { overrideTabs } from "./features/text-based-tabs.js";
@@ -40,6 +41,10 @@ Hooks.on('renderCharacterSheetPF2e', ( app, html, data ) => {
         handleCollapsibleSpellEntries(app, html, data);
     }
 
+    if(game.settings.get(MODULE_ID, 'collapseInventorySections')){
+        handleCollapsibleInventorySections(app, html, data);
+    }
+
     if(game.settings.get(MODULE_ID, 'tabConfig')?.useTextTabs){
         overrideTabs(app, html, data);
     }
@@ -48,6 +53,9 @@ Hooks.on('renderCharacterSheetPF2e', ( app, html, data ) => {
 Hooks.on('renderPartySheetPF2e', ( app, html, data ) => {
     if(["contrast", "on"].includes(game.settings.get(MODULE_ID, 'partySheetConditions'))){
         addConditionsToPartySheet(app, html, data);
+    }
+    if(game.settings.get(MODULE_ID, 'collapseInventorySections')){
+        handleCollapsibleInventorySections(app, html, data);
     }
 });
 
@@ -66,6 +74,7 @@ Hooks.on('preUpdateActor', ( actor, changes, options, id) => {
 Hooks.on('deleteActor', ( actor, action, id ) => {
     removeNpcAttackCheckboxesForActor(actor.id);
     removeCollapsibleSpellEntriesForActor(actor.id);
+    removeCollapsibleInventorySectionsForActor(actor.id);
 });
 
 Hooks.on('deleteToken', ( token, action, id ) => {
